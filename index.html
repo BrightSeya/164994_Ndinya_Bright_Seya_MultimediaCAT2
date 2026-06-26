@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Save Our Wildlife</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Save Our Wildlife</h1>
+  </header>
+
+  <main>
+    <section aria-label="Wildlife conservation video">
+      <div class="video-container">
+        <video id="wildlifeVideo" controls preload="metadata" aria-describedby="videoDesc">
+          <source src="wildlife.mp4" type="video/mp4">
+          <track kind="captions" srclang="en" label="English captions">
+          Your browser does not support the video tag. Please update your browser or
+          <a href="wildlife.mp4">download the video</a> to watch it.
+        </video>
+      </div>
+
+      <p id="videoDesc" class="description">
+        This short film follows conservation teams working to protect endangered species
+        and restore natural habitats around the world. Join us in our mission to safeguard
+        wildlife for future generations.
+      </p>
+
+      <div class="controls">
+        <button id="toggleBtn" aria-pressed="false">
+          Hide Video
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Wildlife Conservation Organization. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
